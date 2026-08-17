@@ -1,0 +1,6 @@
+pandas
+mysql-connector-python
+matplotlib
+seaborn
+streamlit
+scikit-learn

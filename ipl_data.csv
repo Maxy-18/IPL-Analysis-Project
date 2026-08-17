@@ -1,0 +1,81 @@
+match_id,season,match_date,venue,team1,team2,winner,batting_team,player_name,runs,balls,fours,sixes,wickets,overs_bowled,runs_conceded
+1,2024,2024-03-08,Chepauk Stadium,RR,CSK,RR,RR,Sanju Samson,27,25,6,0,3,0.1,5
+1,2024,2024-03-08,Chepauk Stadium,RR,CSK,RR,RR,Yashasvi Jaiswal,37,43,8,4,0,2.2,45
+1,2024,2024-03-08,Chepauk Stadium,RR,CSK,RR,CSK,Ruturaj Gaikwad,93,111,3,3,2,3.2,0
+1,2024,2024-03-08,Chepauk Stadium,RR,CSK,RR,CSK,Shivam Dube,30,49,5,2,1,0.9,21
+2,2024,2024-04-28,Chinnaswamy Stadium,CSK,RR,RR,CSK,Ruturaj Gaikwad,54,62,0,5,3,2.1,24
+2,2024,2024-04-28,Chinnaswamy Stadium,CSK,RR,RR,CSK,Shivam Dube,20,30,5,2,1,2.8,2
+2,2024,2024-04-28,Chinnaswamy Stadium,CSK,RR,RR,RR,Sanju Samson,94,100,4,0,1,3.5,24
+2,2024,2024-04-28,Chinnaswamy Stadium,CSK,RR,RR,RR,Yashasvi Jaiswal,45,66,5,1,2,1.4,42
+3,2024,2024-03-15,Wankhede Stadium,RCB,CSK,RCB,RCB,Virat Kohli,58,67,8,1,2,3.4,3
+3,2024,2024-03-15,Wankhede Stadium,RCB,CSK,RCB,RCB,Rajat Patidar,39,33,5,3,2,0.3,36
+3,2024,2024-03-15,Wankhede Stadium,RCB,CSK,RCB,CSK,Ruturaj Gaikwad,50,55,7,3,3,0.6,8
+3,2024,2024-03-15,Wankhede Stadium,RCB,CSK,RCB,CSK,Shivam Dube,41,49,9,3,3,1.4,8
+4,2024,2024-03-05,Chinnaswamy Stadium,KKR,SRH,KKR,KKR,Shreyas Iyer,90,92,6,4,0,1.5,38
+4,2024,2024-03-05,Chinnaswamy Stadium,KKR,SRH,KKR,KKR,Rinku Singh,69,94,4,4,0,2.7,7
+4,2024,2024-03-05,Chinnaswamy Stadium,KKR,SRH,KKR,SRH,Travis Head,78,87,5,0,2,1.7,29
+4,2024,2024-03-05,Chinnaswamy Stadium,KKR,SRH,KKR,SRH,Abhishek Sharma,10,18,2,1,0,3.5,19
+5,2024,2024-04-25,Wankhede Stadium,RR,KKR,RR,RR,Sanju Samson,30,55,0,4,2,2.0,7
+5,2024,2024-04-25,Wankhede Stadium,RR,KKR,RR,RR,Yashasvi Jaiswal,56,67,3,0,1,3.5,5
+5,2024,2024-04-25,Wankhede Stadium,RR,KKR,RR,KKR,Shreyas Iyer,20,43,1,3,1,0.5,30
+5,2024,2024-04-25,Wankhede Stadium,RR,KKR,RR,KKR,Rinku Singh,80,82,4,4,3,3.9,34
+6,2024,2024-05-21,Rajiv Gandhi Stadium,RR,MI,MI,RR,Sanju Samson,57,77,8,3,0,1.0,4
+6,2024,2024-05-21,Rajiv Gandhi Stadium,RR,MI,MI,RR,Yashasvi Jaiswal,53,46,9,4,1,2.4,0
+6,2024,2024-05-21,Rajiv Gandhi Stadium,RR,MI,MI,MI,Rohit Sharma,19,14,3,0,0,3.4,4
+6,2024,2024-05-21,Rajiv Gandhi Stadium,RR,MI,MI,MI,Suryakumar Yadav,75,82,4,5,3,0.9,8
+7,2024,2024-04-26,Wankhede Stadium,RR,KKR,KKR,RR,Sanju Samson,62,66,1,0,3,1.4,26
+7,2024,2024-04-26,Wankhede Stadium,RR,KKR,KKR,RR,Yashasvi Jaiswal,69,64,1,0,3,2.9,6
+7,2024,2024-04-26,Wankhede Stadium,RR,KKR,KKR,KKR,Shreyas Iyer,41,45,3,4,3,0.6,11
+7,2024,2024-04-26,Wankhede Stadium,RR,KKR,KKR,KKR,Rinku Singh,45,66,3,0,3,3.2,35
+8,2024,2024-03-06,Chinnaswamy Stadium,CSK,RR,CSK,CSK,Ruturaj Gaikwad,62,85,7,1,3,3.6,10
+8,2024,2024-03-06,Chinnaswamy Stadium,CSK,RR,CSK,CSK,Shivam Dube,58,50,6,2,3,1.1,44
+8,2024,2024-03-06,Chinnaswamy Stadium,CSK,RR,CSK,RR,Sanju Samson,81,104,2,1,2,0.9,3
+8,2024,2024-03-06,Chinnaswamy Stadium,CSK,RR,CSK,RR,Yashasvi Jaiswal,84,79,5,0,0,2.3,32
+9,2024,2024-03-03,Chinnaswamy Stadium,KKR,MI,KKR,KKR,Shreyas Iyer,86,82,3,3,0,3.8,36
+9,2024,2024-03-03,Chinnaswamy Stadium,KKR,MI,KKR,KKR,Rinku Singh,41,35,9,0,3,2.6,36
+9,2024,2024-03-03,Chinnaswamy Stadium,KKR,MI,KKR,MI,Rohit Sharma,76,88,4,1,2,1.0,25
+9,2024,2024-03-03,Chinnaswamy Stadium,KKR,MI,KKR,MI,Suryakumar Yadav,26,37,6,2,0,0.0,39
+10,2024,2024-05-09,Wankhede Stadium,KKR,CSK,KKR,KKR,Shreyas Iyer,26,40,1,1,2,1.1,28
+10,2024,2024-05-09,Wankhede Stadium,KKR,CSK,KKR,KKR,Rinku Singh,79,90,9,5,0,2.7,35
+10,2024,2024-05-09,Wankhede Stadium,KKR,CSK,KKR,CSK,Ruturaj Gaikwad,48,46,2,2,0,3.6,35
+10,2024,2024-05-09,Wankhede Stadium,KKR,CSK,KKR,CSK,Shivam Dube,29,38,4,4,1,2.9,13
+11,2025,2025-03-03,Chepauk Stadium,RR,RCB,RCB,RR,Sanju Samson,91,110,4,0,0,1.3,8
+11,2025,2025-03-03,Chepauk Stadium,RR,RCB,RCB,RR,Yashasvi Jaiswal,91,99,2,5,3,2.2,27
+11,2025,2025-03-03,Chepauk Stadium,RR,RCB,RCB,RCB,Virat Kohli,81,73,1,0,1,2.2,23
+11,2025,2025-03-03,Chepauk Stadium,RR,RCB,RCB,RCB,Rajat Patidar,84,85,6,1,0,1.2,2
+12,2025,2025-04-25,Chinnaswamy Stadium,RCB,MI,RCB,RCB,Virat Kohli,81,99,9,5,1,3.7,15
+12,2025,2025-04-25,Chinnaswamy Stadium,RCB,MI,RCB,RCB,Rajat Patidar,30,33,6,0,1,2.9,21
+12,2025,2025-04-25,Chinnaswamy Stadium,RCB,MI,RCB,MI,Rohit Sharma,62,69,4,1,0,1.5,2
+12,2025,2025-04-25,Chinnaswamy Stadium,RCB,MI,RCB,MI,Suryakumar Yadav,70,76,3,3,2,1.2,14
+13,2025,2025-04-09,Rajiv Gandhi Stadium,MI,CSK,MI,MI,Rohit Sharma,18,27,4,3,3,2.7,34
+13,2025,2025-04-09,Rajiv Gandhi Stadium,MI,CSK,MI,MI,Suryakumar Yadav,52,45,1,2,1,2.3,16
+13,2025,2025-04-09,Rajiv Gandhi Stadium,MI,CSK,MI,CSK,Ruturaj Gaikwad,14,12,3,2,2,2.9,20
+13,2025,2025-04-09,Rajiv Gandhi Stadium,MI,CSK,MI,CSK,Shivam Dube,65,89,1,3,1,1.0,45
+14,2025,2025-04-03,Chepauk Stadium,SRH,CSK,SRH,SRH,Travis Head,95,108,9,2,0,2.9,19
+14,2025,2025-04-03,Chepauk Stadium,SRH,CSK,SRH,SRH,Abhishek Sharma,74,85,6,2,3,2.8,35
+14,2025,2025-04-03,Chepauk Stadium,SRH,CSK,SRH,CSK,Ruturaj Gaikwad,26,30,6,4,3,2.7,11
+14,2025,2025-04-03,Chepauk Stadium,SRH,CSK,SRH,CSK,Shivam Dube,88,99,6,4,0,1.2,13
+15,2025,2025-04-15,Rajiv Gandhi Stadium,SRH,KKR,KKR,SRH,Travis Head,37,61,7,5,1,2.6,18
+15,2025,2025-04-15,Rajiv Gandhi Stadium,SRH,KKR,KKR,SRH,Abhishek Sharma,75,88,1,1,2,0.9,12
+15,2025,2025-04-15,Rajiv Gandhi Stadium,SRH,KKR,KKR,KKR,Shreyas Iyer,28,21,0,1,3,2.4,4
+15,2025,2025-04-15,Rajiv Gandhi Stadium,SRH,KKR,KKR,KKR,Rinku Singh,68,86,9,1,3,2.0,15
+16,2025,2025-03-06,Rajiv Gandhi Stadium,MI,CSK,MI,MI,Rohit Sharma,76,97,0,4,1,3.7,7
+16,2025,2025-03-06,Rajiv Gandhi Stadium,MI,CSK,MI,MI,Suryakumar Yadav,68,68,7,5,2,3.8,28
+16,2025,2025-03-06,Rajiv Gandhi Stadium,MI,CSK,MI,CSK,Ruturaj Gaikwad,88,112,6,4,3,3.6,30
+16,2025,2025-03-06,Rajiv Gandhi Stadium,MI,CSK,MI,CSK,Shivam Dube,67,75,3,5,2,3.1,33
+17,2025,2025-03-23,Rajiv Gandhi Stadium,SRH,MI,MI,SRH,Travis Head,46,53,4,2,2,3.6,5
+17,2025,2025-03-23,Rajiv Gandhi Stadium,SRH,MI,MI,SRH,Abhishek Sharma,27,28,3,3,1,2.8,4
+17,2025,2025-03-23,Rajiv Gandhi Stadium,SRH,MI,MI,MI,Rohit Sharma,63,81,5,4,3,1.7,13
+17,2025,2025-03-23,Rajiv Gandhi Stadium,SRH,MI,MI,MI,Suryakumar Yadav,63,79,9,5,0,3.4,36
+18,2025,2025-04-25,Chepauk Stadium,SRH,RR,SRH,SRH,Travis Head,59,77,8,5,1,2.0,17
+18,2025,2025-04-25,Chepauk Stadium,SRH,RR,SRH,SRH,Abhishek Sharma,65,88,0,3,2,2.7,25
+18,2025,2025-04-25,Chepauk Stadium,SRH,RR,SRH,RR,Sanju Samson,31,52,2,4,0,3.6,37
+18,2025,2025-04-25,Chepauk Stadium,SRH,RR,SRH,RR,Yashasvi Jaiswal,82,75,1,5,3,0.5,29
+19,2025,2025-04-07,Rajiv Gandhi Stadium,MI,CSK,CSK,MI,Rohit Sharma,68,80,5,3,2,3.0,26
+19,2025,2025-04-07,Rajiv Gandhi Stadium,MI,CSK,CSK,MI,Suryakumar Yadav,42,39,7,0,0,4.0,22
+19,2025,2025-04-07,Rajiv Gandhi Stadium,MI,CSK,CSK,CSK,Ruturaj Gaikwad,38,34,0,0,1,0.8,1
+19,2025,2025-04-07,Rajiv Gandhi Stadium,MI,CSK,CSK,CSK,Shivam Dube,89,90,3,1,3,2.7,36
+20,2025,2025-03-20,Chepauk Stadium,MI,SRH,SRH,MI,Rohit Sharma,87,86,2,2,0,2.3,19
+20,2025,2025-03-20,Chepauk Stadium,MI,SRH,SRH,MI,Suryakumar Yadav,83,99,6,5,1,0.3,44
+20,2025,2025-03-20,Chepauk Stadium,MI,SRH,SRH,SRH,Travis Head,90,97,1,5,2,3.4,38
+20,2025,2025-03-20,Chepauk Stadium,MI,SRH,SRH,SRH,Abhishek Sharma,25,19,5,4,3,2.6,4
